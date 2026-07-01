@@ -1,0 +1,39 @@
+{
+  "n_videos": 34050,
+  "by_country": {
+    "CA": 24427,
+    "US": 6351,
+    "GB": 3272
+  },
+  "by_category_top10": {
+    "Entertainment": 10726,
+    "News & Politics": 3573,
+    "People & Blogs": 3343,
+    "Music": 3238,
+    "Comedy": 2697,
+    "Sports": 2596,
+    "Howto & Style": 2055,
+    "Film & Animation": 1666,
+    "Science & Technology": 1058,
+    "Gaming": 1048
+  },
+  "trending_date_range": [
+    "2017-11-14 00:00:00",
+    "2018-06-14 00:00:00"
+  ],
+  "publish_date_range": [
+    "2006-07-23 08:24:11+00:00",
+    "2018-06-14 02:25:38+00:00"
+  ],
+  "viral_class_counts": {
+    "viral": 3426,
+    "non_viral": 30624,
+    "viral_rate": 0.10061674008810573
+  },
+  "max_views": {
+    "min": 559,
+    "median": 331391,
+    "p90": 2414789,
+    "max": 424538912
+  }
+}
